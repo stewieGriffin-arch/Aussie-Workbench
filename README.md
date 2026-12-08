@@ -1,14 +1,29 @@
-# 澳洲开工 | Aussie Workbench
+# Aussie Workbench
 
-原名 Australia OS。一个面向澳洲打工度假（WHV）的离线工作台，用来查找雇主、跟进工程线索，以及测算税后收入和储蓄。
+**Find employers. Follow construction projects. Plan what you can save.**
 
-## 怎么用
+Aussie Workbench (澳洲开工, formerly Australia OS) is an offline workspace for people planning or navigating a Working Holiday in Australia. It brings job research and budgeting into one self-contained HTML file.
 
-下载 [Australia-OS.html](./Australia-OS.html)，在电脑上用浏览器打开。不用安装或注册。
+`Offline-first` · `No sign-in` · `No installation`
 
-- **就业情报**：搜索、筛选和收藏岗位与雇主，记录跟进状态。
-- **工程项目**：查看项目进展、参与方、消息来源和核对日期。
-- **职业成长与省钱**：整理从找工到技能成长、控制日常开支的实用信息。
-- **税后储蓄**：把多份工作的收入和生活开支一起测算。
+## What you can do
 
-内置情报不是实时招聘信息，请以原始来源为准。收支测算仅供规划参考。收藏和跟进记录保存在使用者自己的浏览器中。
+| Module | What it helps you do |
+| --- | --- |
+| **Job intelligence** | Search and filter employers and roles, save promising leads, and track your follow-ups. WHV labels reflect explicit information; an unlabeled listing is not a confirmation of eligibility. |
+| **Construction projects** | See project updates, organisations involved, source links, and when information was last checked. Use the project list to identify companies worth researching. |
+| **Career development** | Explore practical next steps as you move from finding a first role to building skills. |
+| **Living costs** | Set a budget and see where day-to-day expenses can be reduced. |
+| **Take-home pay & savings** | Model income from more than one job alongside living expenses to estimate take-home pay and savings. |
+
+## Get started
+
+1. Open [Australia-OS.html](./Australia-OS.html) and use GitHub’s **Download raw file** button.
+2. Open the downloaded file in your browser. The interface is in Simplified Chinese. No server or account is required.
+3. Start with employers or projects in your target area, then run a savings estimate with your expected hours and costs.
+
+## Data and privacy
+
+- Built-in listings are research snapshots, not a live job feed. Check original sources for current openings and requirements.
+- Pay, tax and savings figures are planning estimates.
+- Saved leads and follow-ups are stored in your browser. Use the app’s export feature if you want a backup or plan to move to another device.
